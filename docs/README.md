@@ -2,6 +2,7 @@
 
 The building of a device, is it the one?
 
-### Some relevant questions
+### Some relevant points
 
-* One
+* Cartheur branding: CAR-0024.R0
+* Mor
